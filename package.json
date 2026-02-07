@@ -10,10 +10,13 @@
     "test": "jest"
   },
   "dependencies": {
+    "@react-native-camera-roll/camera-roll": "^7.10.2",
+    "@react-native/new-app-screen": "0.83.1",
     "react": "19.2.0",
     "react-native": "0.83.1",
-    "@react-native/new-app-screen": "0.83.1",
-    "react-native-safe-area-context": "^5.5.2"
+    "react-native-google-mobile-ads": "^14.11.0",
+    "react-native-safe-area-context": "^5.5.2",
+    "react-native-video": "^6.1.0"
   },
   "devDependencies": {
     "@babel/core": "^7.25.2",
